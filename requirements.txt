@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+opencv-python
+paddleocr
+ultralytics
+python-docx
+reportlab
+openpyxl
+pandas
+numpy
+sqlalchemy
+python-multipart
+pydantic-settings

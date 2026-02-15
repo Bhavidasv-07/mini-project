@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digitization System</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Automated Handwritten Document Digitization</h1>
+    <p>Upload a JPG, PNG, or PDF to generate DOCX/PDF/XLSX outputs.</p>
+
+    <label class="drop-zone" for="fileInput">Drop file here or click to browse</label>
+    <input id="fileInput" type="file" accept=".jpg,.jpeg,.png,.pdf" hidden />
+
+    <button id="uploadBtn">Upload & Process</button>
+    <p id="status"></p>
+
+    <section id="downloads" class="hidden">
+      <h2>Downloads</h2>
+      <a id="docxLink" target="_blank">Download DOCX</a>
+      <a id="pdfLink" target="_blank">Download PDF</a>
+      <a id="xlsxLink" target="_blank">Download XLSX</a>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
